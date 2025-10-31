@@ -32,28 +32,6 @@
 <h1 align="center">Agent Git: Agent Version Control, Open-Branching, and Reinforcement Learning MDP for Agentic AI</h1>
 
 
-<div align="center">
-
-[![Docs](https://img.shields.io/badge/docs-latest-blue?logo=readthedocs&logoColor=auto)](https://katadavidxd.github.io/Agent-Git/)
-[![GitHub stars](https://img.shields.io/github/stars/katadavidxd/agent-git?logo=github&logoColor=auto)](https://github.com/KataDavidXD/Agent-Git/stargazers)
-[![License](https://img.shields.io/github/license/katadavidxd/agent-git?logoColor=auto)](https://github.com/KataDavidXD/Agent-Git/blob/main/LICENSE)
-[![Pre-release Wheel](https://img.shields.io/badge/Download-Pre--release-blue?logo=python&logoColor=white)](https://github.com/KataDavidXD/Agent-Git/releases/tag/V0.1.0-alpha)
-
-[![WeChat](https://img.shields.io/badge/WeChat-AgentGit-green?logo=wechat&logoColor=white)](https://github.com/user-attachments/assets/e0759fe0-45a9-40b1-9c5c-a9869aee5b63)
-[![Reddit](https://img.shields.io/badge/Reddit-AgentGit-orange?logo=reddit&logoColor=white)](https://www.reddit.com/r/AgentGit/s/mstmirU8zo)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=auto)](https://discord.gg/C82Z9C6P)
-
-</div>
-
-
-<p align="center">
-  <a href="https://katadavidxd.github.io/Agent-Git/">📖 <b>Documentation </b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://github.com/KataDavidXD/Agent-Git/blob/main/Agent_Git.pdf">🧾 <b>White Paper</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="https://camo.hku.hk/research-labs/research-labs-lab-for-ai-agents-in-business-and-economics/">🏛️ <b>Our Lab</b></a>
-</p>
-
 ##
 
 **Agent Git** is the first self-contained package that extends the standard Agentic framework, such as
@@ -100,15 +78,6 @@ You can download the **pre-release version** of Agent Git as a Python wheel from
 > ⚠️ This is a pre-release version. Please use with caution and report any issues.
 
 ## Installation
-
-## Quick Start Video: Download & Prepare to Use
-
-<p align="center">
-  <a href="https://youtu.be/GBb2VNR8ZKo?si=f8q59feJz4yju3Em" target="_blank">
-    <img width="1163" height="814" alt="Agent-Git Demo Video" src="https://github.com/user-attachments/assets/09f6d4cf-578a-4784-a53b-c7d18bef0005" />
-  </a>
-</p>
-
 
 
 ### Using uv (Recommended)
@@ -729,30 +698,4 @@ For detailed information, see:
 - API documentation (coming soon)
 - Deployment guide (coming soon)
 
-## Contributing
 
-We welcome contributions! Agent Git is open source and actively seeking:
-
-- Bug reports and feature requests
-- Tool implementations with reverse functions
-- Documentation improvements
-- Performance optimizations
-
-Partners: **HKU Lab for AI Agents in Business and Economics**
-
-👉 [Learn more](https://camo.hku.hk/research-labs/research-labs-lab-for-ai-agents-in-business-and-economics/)
-
-## License
-Agent Git is released under the Apache 2.0 License, ensuring compatibility with the LangGraph and Agno ecosystems while providing patent protection and commercial-friendly terms.
-
-## Support
-
-- GitHub Issues: Report bugs or request features
-- Documentation: See `whitePaper.pdf`
-
-Incoming System Addon: Agent-Testing 
-
-
----
-
-Built for the LangChain/LangGraph community
